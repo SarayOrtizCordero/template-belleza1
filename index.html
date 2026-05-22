@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bella Aura — Estudio de Belleza y Estética en Madrid. Servicios personalizados de piel, maquillaje y peluquería de alta gama.">
+    <title>Bella Aura — Estudio de Belleza y Estética</title>
+
+    <!-- Fuentes de Diseño — @fontsource via jsDelivr CDN -->
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/playfair-display@5.1.0/index.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/dm-sans@5.0.0/index.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- FLOATING ACTION BUTTON — WHATSAPP -->
+    <a href="https://wa.me/34910000000?text=Hola%20Bella%20Aura%2C%20me%20interesa%20conocer%20sus%20servicios%20de%20belleza%20y%20reservar%20una%20cita."
+       class="fab-whatsapp"
+       aria-label="Contactar por WhatsApp"
+       target="_blank"
+       rel="noopener noreferrer">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.67-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.076 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421-7.403h-.004a9.87 9.87 0 00-9.746 9.798c0 2.734.732 5.41 2.124 7.738L2.843 22.5l8.368-2.196a9.9 9.9 0 004.736 1.204h.005c5.444 0 9.866-4.422 9.866-9.865 0-2.631-.997-5.107-2.813-6.987-1.816-1.879-4.293-2.913-6.891-2.913"/>
+        </svg>
+    </a>
+
+    <!-- MOBILE OVERLAY MENU -->
+    <div class="mobile-overlay" id="mobileMenu" role="dialog" aria-modal="true" aria-label="Menú de navegación">
+        <button class="mobile-overlay-close" id="menuClose" aria-label="Cerrar menú">✕</button>
+        <a href="#servicios" aria-label="Ver servicios">Servicios</a>
+        <a href="#filosofia"    aria-label="Ver tendencias">Tendencias</a>
+        <a href="#galeria"      aria-label="Ver galería">Galería</a>
+        <a href="#reservar"     aria-label="Reservar experiencia">Reservar</a>
+    </div>
+
+    <!-- NAV -->
+    <nav class="nav" id="mainNav" aria-label="Navegación principal">
+        <a href="#inicio" class="nav-logo" aria-label="Bella Aura — volver al inicio">Bella Aura</a>
+        <ul class="nav-links">
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#filosofia">Tendencias</a></li>
+            <li><a href="#galeria">Galería</a></li>
+            <li><a href="#reservar">Reservar</a></li>
+        </ul>
+        <a href="#reservar" class="nav-reserve">Agenda tu cita</a>
+        <button class="nav-burger" id="menuOpen" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileMenu">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero" id="inicio" aria-label="Sección principal — Bella Aura">
+        <div class="hero-bg" id="heroBg" role="img" aria-label="Ambiente elegante de salón de belleza con una iluminación cálida"></div>
+        <div class="hero-overlay" aria-hidden="true"></div>
+        <div class="hero-particles" aria-hidden="true">
+          <span class="petal petal-1"></span>
+          <span class="petal petal-2"></span>
+          <span class="petal petal-3"></span>
+          <span class="petal petal-4"></span>
+          <span class="petal petal-5"></span>
+        </div>
+        <div class="hero-content">
+            <p class="hero-eyebrow">Estudio de Belleza · Madrid</p>
+            <h1 class="hero-title">El arte de<br><em>revelar tu belleza</em></h1>
+            <p class="hero-sub">Una experiencia de belleza diseñada para quienes aprecian el detalle, la privacidad y resultados que perduran.</p>
+            <a href="#reservar" class="hero-cta">
+                Solicita tu ritual
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+            </a>
+        </div>
+    </section>
+
+    <!-- FEATURED COLLECTION -->
+    <section class="featured section" aria-label="Colección Bella Aura">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="eyebrow">Colección Bella Aura</span>
+                <h2 class="section-title">Experiencias únicas, resultados que perduran</h2>
+                <p class="section-subtitle">Descubre rituales exclusivos diseñados para transformar tu piel, tu cabello y tu estado de ánimo en una sola visita.</p>
+            </div>
+            <div class="feature-grid">
+                <article class="feature-card reveal">
+                    <div class="feature-card-img-wrap">
+                        <img src="assets/images/chelson-tamares-vtQHwU4F13s-unsplash.jpg" alt="Botellas de tratamiento en estante de madera" loading="lazy">
+                    </div>
+                    <div class="feature-card-body">
+                        <p class="feature-card-cat">Ritual Facial</p>
+                        <h3 class="feature-card-name">Glow de Belleza</h3>
+                        <p class="feature-card-desc">Tratamiento profundo con mascarillas luminosas, masaje drenante y activos que devuelven firmeza y radiancia duradera a tu piel.</p>
+                        <a href="#reservar" class="feature-card-cta">Solicitar ritual</a>
+                    </div>
+                </article>
+                <article class="feature-card reveal reveal-d1">
+                    <div class="feature-card-img-wrap">
+                        <img src="assets/images/hayley-kim-studios-sRSRuxkOuzI-unsplash.jpg" alt="Mujer recibiendo manicura profesional en salón" loading="lazy">
+                    </div>
+                    <div class="feature-card-body">
+                        <p class="feature-card-cat">Nail Atelier</p>
+                        <h3 class="feature-card-name">Look de Lujo</h3>
+                        <p class="feature-card-desc">Manicuras y pedicuras boutique con acabados a medida, esmaltes premium y un protocolo regenerador para manos impecables.</p>
+                        <a href="#reservar" class="feature-card-cta">Descubrir el servicio</a>
+                    </div>
+                </article>
+                <article class="feature-card reveal reveal-d2">
+                    <div class="feature-card-img-wrap">
+                        <img src="assets/images/lindsay-cash-QZ8aqXvP8LQ-unsplash.jpg" alt="Rincón elegante de salón con detalles rosa" loading="lazy">
+                    </div>
+                    <div class="feature-card-body">
+                        <p class="feature-card-cat">Atención Boutique</p>
+                        <h3 class="feature-card-name">Experiencia Bella Aura</h3>
+                        <p class="feature-card-desc">Un ambiente privado y personalizado pensado para quienes buscan tranquilidad, estilo y un servicio exclusivo de principio a fin.</p>
+                        <a href="#reservar" class="feature-card-cta">Explorar la experiencia</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- STATS STRIP -->
+    <div class="stats-strip" role="region" aria-label="Datos del centro">
+        <div class="stats-inner">
+            <div class="stat-item">
+                <span class="stat-number">15+</span>
+                <span class="stat-label">Años de experiencia</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat-item">
+                <span class="stat-number">28</span>
+                <span class="stat-label">Servicios exclusivos</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat-item">
+                <span class="stat-number">98%</span>
+                <span class="stat-label">Satisfacción de clientes</span>
+            </div>
+            <div class="stat-divider" aria-hidden="true"></div>
+            <div class="stat-item">
+                <span class="stat-number">4</span>
+                <span class="stat-label">Premios de excelencia</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- BRANDS MARQUEE -->
+    <div class="brands-section" aria-label="Marcas con las que trabajamos">
+      <div class="container">
+        <p class="brands-eyebrow reveal">Trabajamos con las marcas más exigentes del sector</p>
+      </div>
+      <div class="brands-track-wrap">
+        <div class="brands-track" aria-hidden="true">
+          <span class="brand-item">Kérastase</span>
+          <span class="brand-sep" aria-hidden="true">·</span>
+          <span class="brand-item">Olaplex</span>
+          <span class="brand-sep" aria-hidden="true">·</span>
+          <span class="brand-item">La Mer</span>
+          <span class="brand-sep" aria-hidden="true">·</span>
+          <span class="brand-item">Augustinus Bader</span>
+          <span class="brand-sep" aria-hidden="true">·</span>
+          <span class="brand-item">K18</span>
+          <span class="brand-sep" aria-hidden="true">·</span>
+          <span class="brand-item">Moroccanoil</span>
+          <span class="brand-sep" aria-hidden="true">·</span>
+          <span class="brand-item">Charlotte Tilbury</span>
+          <span class="brand-sep" aria-hidden="true">·</span>
+          <span class="brand-item">Sisley Paris</span>
+          <span class="brand-sep" aria-hidden="true">·</span>
+          <span class="brand-item">Kérastase</span>
+          <span class="brand-sep" aria-hidden="true">·</span>
+          <span class="brand-item">Olaplex</span>
+          <span class="brand-sep" aria-hidden="true">·</span>
+          <span class="brand-item">La Mer</span>
+          <span class="brand-sep" aria-hidden="true">·</span>
+          <span class="brand-item">Augustinus Bader</span>
+          <span class="brand-sep" aria-hidden="true">·</span>
+          <span class="brand-item">K18</span>
+          <span class="brand-sep" aria-hidden="true">·</span>
+          <span class="brand-item">Moroccanoil</span>
+          <span class="brand-sep" aria-hidden="true">·</span>
+          <span class="brand-item">Charlotte Tilbury</span>
+          <span class="brand-sep" aria-hidden="true">·</span>
+          <span class="brand-item">Sisley Paris</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- SERVICIOS CAROUSEL -->
+    <section class="services section" id="servicios" aria-label="Nuestros servicios">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="eyebrow">Nuestros Servicios</span>
+                <h2 class="section-title">Servicios de belleza diseñados para ti</h2>
+                <p class="section-subtitle">Cada servicio combina técnicas de estética con un toque de lujo para realzar tu piel, cabello y estilo.</p>
+            </div>
+        </div>
+
+        <div class="carousel-wrapper" id="carouselTrack" role="region" aria-label="Carrusel de servicios">
+
+            <article class="service-card reveal">
+                <div class="service-card-img-wrap">
+                    <div class="service-card-tag">Facial</div>
+                    <img src="assets/images/valeriia-miller-_42NKYROG7g-unsplash.jpg" alt="Sonrisa y cuidado de belleza" class="service-card-img" loading="lazy">
+                    <span class="service-card-price" aria-label="Precio desde 85 euros">Desde 85€</span>
+                </div>
+                <div class="service-card-body">
+                    <p class="service-card-cat">Cuidado Facial</p>
+                    <h3 class="service-card-name">Faciales Personalizados</h3>
+                    <p class="service-card-desc">Tratamientos adaptados a cada tipo de piel con activos de renovación celular que aportan luminosidad, firmeza y equilibrio visible.</p>
+                    <span class="service-card-duration">
+                      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                      ~75 min
+                    </span>
+                    <a href="#reservar" class="service-card-cta">
+                        Más información
+                        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 7h10M7 3l4 4-4 4"/></svg>
+                    </a>
+                </div>
+            </article>
+
+            <article class="service-card reveal reveal-d1">
+                <div class="service-card-img-wrap">
+                    <div class="service-card-tag">Maquillaje</div>
+                    <img src="assets/images/sunny-ng-KVIlNRoGwxk-unsplash.jpg" alt="Maquillaje suave y look floral" class="service-card-img" loading="lazy">
+                    <span class="service-card-price" aria-label="Precio desde 110 euros">Desde 110€</span>
+                </div>
+                <div class="service-card-body">
+                    <p class="service-card-cat">Maquillaje</p>
+                    <h3 class="service-card-name">Maquillaje de Autor</h3>
+                    <p class="service-card-desc">Estilos para eventos, novias y sesiones editoriales. Realza tu expresión con acabados impecables y una técnica que respeta la piel.</p>
+                    <span class="service-card-duration">
+                      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                      ~60 min
+                    </span>
+                    <a href="#reservar" class="service-card-cta">
+                        Ver opciones
+                        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 7h10M7 3l4 4-4 4"/></svg>
+                    </a>
+                </div>
+            </article>
+
+            <article class="service-card reveal reveal-d2">
+                <div class="service-card-img-wrap">
+                    <div class="service-card-tag">Nails</div>
+                    <img src="assets/images/chelson-tamares-vtQHwU4F13s-unsplash.jpg" alt="Manicura profesional en salón de belleza" class="service-card-img" loading="lazy">
+                    <span class="service-card-price" aria-label="Precio desde 145 euros">Desde 145€</span>
+                </div>
+                <div class="service-card-body">
+                    <p class="service-card-cat">Nail Atelier</p>
+                    <h3 class="service-card-name">Manicura y Pedicura</h3>
+                    <p class="service-card-desc">Esmaltes de alta duración, diseños exclusivos y un protocolo regenerador que devuelve luminosidad y elegancia a manos y pies.</p>
+                    <span class="service-card-duration">
+                      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                      ~75 min
+                    </span>
+                    <a href="#reservar" class="service-card-cta">
+                        Reservar tratamiento
+                        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 7h10M7 3l4 4-4 4"/></svg>
+                    </a>
+                </div>
+            </article>
+
+            <article class="service-card reveal reveal-d3">
+                <div class="service-card-img-wrap">
+                    <div class="service-card-tag">Cabello</div>
+                    <img src="assets/images/icons8-team-y2T5hT7pWx4-unsplash.jpg" alt="Productos profesionales para cabello y estilismo" class="service-card-img" loading="lazy">
+                    <span class="service-card-price" aria-label="Precio desde 95 euros">Desde 95€</span>
+                </div>
+                <div class="service-card-body">
+                    <p class="service-card-cat">Cabello &amp; Estilo</p>
+                    <h3 class="service-card-name">Estilismo y Color</h3>
+                    <p class="service-card-desc">Cortes, peinados y coloraciones creativas pensadas para resaltar tu belleza natural con un acabado profesional y duradero.</p>
+                    <span class="service-card-duration">
+                      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                      ~90 min
+                    </span>
+                    <a href="#reservar" class="service-card-cta">
+                        Solicitar cita
+                        <svg width="14" height="14" viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 7h10M7 3l4 4-4 4"/></svg>
+                    </a>
+                </div>
+            </article>
+
+        </div>
+
+        <div class="container carousel-nav-wrap">
+            <div class="carousel-nav" role="group" aria-label="Controles del carrusel">
+                <button class="carousel-btn" id="carouselPrev" aria-label="Servicio anterior">
+                    <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M11 4l-5 5 5 5"/></svg>
+                </button>
+                <div class="carousel-dots" id="carouselDots" role="tablist" aria-label="Indicador de posición del carrusel"></div>
+                <button class="carousel-btn" id="carouselNext" aria-label="Siguiente servicio">
+                    <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M7 4l5 5-5 5"/></svg>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- PHILOSOPHY -->
+    <section class="philosophy" id="filosofia" aria-label="Tendencias de belleza de Bella Aura">
+        <div class="philosophy-inner reveal">
+            <div class="philosophy-rule" aria-hidden="true"></div>
+            <h2 class="philosophy-title">La belleza es una <em>experiencia personal</em>,<br>no una talla única</h2>
+            <p class="philosophy-body">
+                En Bella Aura creemos que la auténtica belleza nace del cuidado consciente y de un estilo hecho a medida. Cada sesión se crea para que te sientas segura, elegante y con la piel radiante.
+            </p>
+            <p class="philosophy-body">
+                Seleccionamos productos premium y técnicas vanguardistas para ofrecer resultados visibles sin renunciar a un servicio delicado y respetuoso con tu piel.
+            </p>
+            <div class="philosophy-values" role="list">
+                <div class="philosophy-value" role="listitem">
+                    <div class="philosophy-icon" aria-hidden="true">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.25"><path d="M10 2C6 2 3 5 3 9c0 5 7 9 7 9s7-4 7-9c0-4-3-7-7-7z"/></svg>
+                    </div>
+                    <span class="philosophy-value-label">Belleza holística</span>
+                </div>
+                <div class="philosophy-value" role="listitem">
+                    <div class="philosophy-icon" aria-hidden="true">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.25"><circle cx="10" cy="10" r="3"/><path d="M10 1v3M10 16v3M1 10h3M16 10h3M4 4l2 2M12 12l2 2M14 4l-2 2M6 12l-2 2"/></svg>
+                    </div>
+                    <span class="philosophy-value-label">Ingredientes puros</span>
+                </div>
+                <div class="philosophy-value" role="listitem">
+                    <div class="philosophy-icon" aria-hidden="true">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.25"><path d="M10 3c3.5 0 6 2.5 6 5.5 0 4-6 9-6 9S4 12.5 4 8.5C4 5.5 6.5 3 10 3z"/><path d="M10 11V7M8 9h4"/></svg>
+                    </div>
+                    <span class="philosophy-value-label">Sostenibilidad</span>
+                </div>
+                <div class="philosophy-value" role="listitem">
+                    <div class="philosophy-icon" aria-hidden="true">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.25"><path d="M10 2l2.5 5H18l-4.5 3.5 1.75 5.5L10 13l-5.25 3 1.75-5.5L2 7h5.5z"/></svg>
+                    </div>
+                    <span class="philosophy-value-label">Excelencia clínica</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="section" id="galeria" aria-label="Galería de instalaciones">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="eyebrow">Nuestro Espacio</span>
+                <h2 class="section-title">Instalaciones diseñadas para la serenidad</h2>
+                <p class="section-subtitle">Más de 1.200 m² concebidos por arquitectos especializados en ambientes de belleza y confort.</p>
+            </div>
+        </div>
+        <div class="container">
+            <div class="gallery-grid">
+                <div class="gallery-item reveal">
+                    <img src="assets/images/lindsay-cash-QZ8aqXvP8LQ-unsplash.jpg" alt="Espacio de recepción elegante con detalles de belleza" loading="lazy">
+                </div>
+                <div class="gallery-item reveal reveal-d1">
+                    <img src="assets/images/sunny-ng-KVIlNRoGwxk-unsplash.jpg" alt="Cabina privada de belleza con iluminación cálida" loading="lazy">
+                </div>
+                <div class="gallery-item reveal reveal-d2">
+                    <img src="assets/images/hero.jpg" alt="Rincón de meditación con velas aromáticas y elementos naturales" loading="lazy">
+                </div>
+                <div class="gallery-item reveal">
+                    <img src="assets/images/chelson-tamares-vtQHwU4F13s-unsplash.jpg" alt="Selección de productos de cosmética natural orgánica" loading="lazy">
+                </div>
+                <div class="gallery-item reveal reveal-d1">
+                    <img src="assets/images/mathilde-langevin-FDRaYqiTY1k-unsplash.jpg" alt="Zona de manicure boutique con colores suaves" loading="lazy">
+                </div>
+                <div class="gallery-item reveal reveal-d2">
+                    <img src="assets/images/icons8-team-y2T5hT7pWx4-unsplash.jpg" alt="Ilustración estilizada de belleza y bienestar" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials section" id="testimonios" aria-label="Testimonios de clientes">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="eyebrow">Experiencias Reales</span>
+                <h2 class="section-title">Lo que dicen quienes nos visitan</h2>
+            </div>
+            <div class="testimonials-grid">
+
+                <div class="testimonial reveal">
+                    <div class="testimonial-stars" role="img" aria-label="5 estrellas de 5">
+                        <span aria-hidden="true">★★★★★</span>
+                    </div>
+                    <div class="testimonial-mark" aria-hidden="true">"</div>
+                    <p class="testimonial-text">Llegué agotada y salí renacida. El masaje holístico fue una experiencia que jamás olvidaré. El personal cuida cada detalle con una delicadeza que pocas veces he vivido.</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=88&h=88&q=80" alt="Sofía Martínez" class="testimonial-avatar" loading="lazy">
+                        <div>
+                            <p class="testimonial-name">Sofía Martínez</p>
+                            <p class="testimonial-role">Directora Creativa · Madrid</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial reveal reveal-d1">
+                    <div class="testimonial-stars" role="img" aria-label="5 estrellas de 5">
+                        <span aria-hidden="true">★★★★★</span>
+                    </div>
+                    <div class="testimonial-mark" aria-hidden="true">"</div>
+                    <p class="testimonial-text">El facial personalizado transformó mi piel en tres sesiones. Bella Aura no es un salón cualquiera: es un lugar donde te sientes realmente cuidada, en todos los sentidos.</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=88&h=88&q=80" alt="Carlos Ruiz" class="testimonial-avatar" loading="lazy">
+                        <div>
+                            <p class="testimonial-name">Carlos Ruiz</p>
+                            <p class="testimonial-role">Arquitecto · Barcelona</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial reveal reveal-d2">
+                    <div class="testimonial-stars" role="img" aria-label="5 estrellas de 5">
+                        <span aria-hidden="true">★★★★★</span>
+                    </div>
+                    <div class="testimonial-mark" aria-hidden="true">"</div>
+                    <p class="testimonial-text">Mi facial personalizado transformó mi piel en tan sólo tres sesiones. Bella Aura no es un salón cualquiera, es un lugar donde te sientes realmente bella.</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=88&h=88&q=80" alt="Elena Vidal" class="testimonial-avatar" loading="lazy">
+                        <div>
+                            <p class="testimonial-name">Elena Vidal</p>
+                            <p class="testimonial-role">Médica Dermatóloga · Sevilla</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GIFT SECTION -->
+    <section class="gift-section" aria-label="Bonos regalo Bella Aura">
+      <div class="gift-inner reveal">
+        <div class="gift-content">
+          <span class="eyebrow eyebrow--light">Regala Belleza</span>
+          <h2 class="gift-title">El regalo perfecto para <em>quien más quieres</em></h2>
+          <p class="gift-desc">Nuestros bonos regalo son personalizables en importe y servicio. Entrega física o digital en menos de 24 horas.</p>
+          <div class="gift-cta-row">
+            <a href="#reservar" class="gift-btn-primary">
+              Solicitar Bono Regalo
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+            </a>
+            <a href="https://wa.me/34910000000?text=Hola%2C%20me%20interesa%20un%20bono%20regalo" class="gift-btn-secondary" target="_blank" rel="noopener noreferrer">
+              Consultar por WhatsApp
+            </a>
+          </div>
+        </div>
+        <div class="gift-visual" aria-hidden="true">
+          <div class="gift-card-mock">
+            <span class="gift-card-logo">Bella Aura</span>
+            <span class="gift-card-label">Bono Regalo</span>
+            <span class="gift-card-dots">· · · ·  · · · ·  · · · ·</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BOOKING FORM -->
+    <section class="section section-booking" id="reservar" aria-label="Formulario de reserva">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="eyebrow">Reserva tu Servicio</span>
+                <h2 class="section-title">Reserva tu momento Bella Aura</h2>
+                <p class="section-subtitle">Un asesor personal confirmará tu cita en menos de 24 horas y personalizará cada detalle contigo.</p>
+            </div>
+
+            <div class="booking-card reveal">
+                <form id="bookingForm" novalidate aria-label="Formulario de solicitud de reserva">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="fname" class="form-label">Nombre <span aria-hidden="true">*</span></label>
+                            <input type="text" id="fname" name="fname" class="form-input" placeholder="Tu nombre" required autocomplete="given-name" aria-required="true">
+                        </div>
+                        <div class="form-group">
+                            <label for="lname" class="form-label">Apellidos <span aria-hidden="true">*</span></label>
+                            <input type="text" id="lname" name="lname" class="form-input" placeholder="Tus apellidos" required autocomplete="family-name" aria-required="true">
+                        </div>
+                    </div>
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email <span aria-hidden="true">*</span></label>
+                            <input type="email" id="email" name="email" class="form-input" placeholder="tu@email.com" required autocomplete="email" aria-required="true">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone" class="form-label">Teléfono</label>
+                            <input type="tel" id="phone" name="phone" class="form-input" placeholder="+34 600 000 000" autocomplete="tel">
+                        </div>
+                    </div>
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="service" class="form-label">Servicio <span aria-hidden="true">*</span></label>
+                            <div class="form-select-wrap">
+                                <select id="service" name="service" class="form-select" required aria-required="true">
+                                <option value="" disabled selected>Selecciona un servicio</option>
+                                <option>Faciales Personalizados</option>
+                                <option>Maquillaje de Autor</option>
+                                <option>Manicura y Pedicura</option>
+                                <option>Estilismo y Color</option>
+                                <option>Paquete Pareja</option>
+                                <option>Bono Regalo</option>
+                                </select>
+                                <svg class="form-select-arrow" width="13" height="13" viewBox="0 0 13 13" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 5l4.5 4.5L11 5"/></svg>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="date" class="form-label">Fecha preferida</label>
+                            <input type="date" id="date" name="date" class="form-input">
+                        </div>
+                    </div>
+                    <div class="form-group form-group-mb">
+                        <label for="message" class="form-label">Notas o necesidades especiales</label>
+                        <textarea id="message" name="message" class="form-textarea" placeholder="Cuéntanos sobre tus objetivos, condiciones de salud relevantes o preferencias especiales..." aria-describedby="msg-hint"></textarea>
+                        <span id="msg-hint" class="form-hint">Esta información nos ayuda a personalizar tu experiencia al máximo.</span>
+                    </div>
+                    <button type="submit" class="form-submit">
+                        Solicitar mi reserva
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4"/></svg>
+                    </button>
+                    <div class="form-error" id="formError" role="alert" aria-live="polite">
+                        Ocurrió un error al enviar tu solicitud. Por favor, inténtalo de nuevo.
+                    </div>
+                    <p class="form-note">
+                        <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="5" width="8" height="6" rx="1"/><path d="M4 5V3.5a2 2 0 0 1 4 0V5"/></svg>
+                        Tu privacidad es sagrada para nosotros. Tus datos son solo nuestros.
+                    </p>
+                </form>
+                <div class="form-success" id="formSuccess" role="alert" aria-live="polite" tabindex="-1">
+                    <div class="success-icon" aria-hidden="true">
+                        <svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 14l5 5L21 8"/></svg>
+                    </div>
+                    <h3 class="success-title">¡Reserva recibida!</h3>
+                    <p class="success-body">Gracias por confiar en Bella Aura. Nuestro equipo te contactará en las próximas 24 horas para confirmar tu cita y personalizar cada detalle.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer role="contentinfo">
+        <div class="footer-top">
+            <div>
+                <div class="footer-logo">Bella Aura</div>
+                <p class="footer-tagline">Donde cada detalle celebra tu belleza. Serrano, Madrid.</p>
+            </div>
+            <div>
+                <p class="footer-col-h">Servicios</p>
+                <ul class="footer-links">
+                    <li><a href="#servicios">Faciales Personalizados</a></li>
+                    <li><a href="#servicios">Maquillaje de Autor</a></li>
+                    <li><a href="#servicios">Manicura y Pedicura</a></li>
+                    <li><a href="#servicios">Estilismo y Color</a></li>
+                    <li><a href="#reservar">Paquetes Pareja</a></li>
+                </ul>
+            </div>
+            <div>
+                <p class="footer-col-h">Centro</p>
+                <ul class="footer-links">
+                    <li><a href="#filosofia">Nuestra Filosofía</a></li>
+                    <li><a href="#galeria">Instalaciones</a></li>
+                    <li><a href="#filosofia">Nuestro Equipo</a></li>
+                    <li><a href="#reservar">Bonos Regalo</a></li>
+                    <li><a href="#filosofia">Blog de Belleza</a></li>
+                </ul>
+            </div>
+            <div>
+                <p class="footer-col-h">Contacto</p>
+                <ul class="footer-links">
+                    <li><a href="tel:+34910000000">+34 910 000 000</a></li>
+                    <li><a href="mailto:hola@bellaaura.com">hola@bellaaura.com</a></li>
+                    <li><a href="#galeria">C/ Serrano 42, Madrid</a></li>
+                </ul>
+                <p class="footer-schedule">
+                    Lun–Vie: 9:00 – 21:00<br>Sáb–Dom: 10:00 – 20:00
+                </p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p class="footer-copy">© 2025 Bella Aura. Todos los derechos reservados.</p>
+            <nav class="footer-social" aria-label="Redes sociales de Bella Aura">
+                <a href="#" aria-label="Instagram">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+                </a>
+                <a href="#" aria-label="Facebook">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M18 2h-3a4 4 0 0 0-4 4v3H8v4h3v8h4v-8h3l1-4h-4V6a1 1 0 0 1 1-1h3z"/></svg>
+                </a>
+                <a href="#" aria-label="Pinterest">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.24 2.65 7.86 6.39 9.29-.09-.78-.17-1.98.03-2.83.19-.77 1.28-5.43 1.28-5.43s-.33-.65-.33-1.62c0-1.52.88-2.66 1.97-2.66.93 0 1.38.7 1.38 1.54 0 .94-.6 2.34-.91 3.64-.26 1.09.54 1.97 1.61 1.97 1.93 0 3.42-2.04 3.42-4.97 0-2.6-1.87-4.42-4.54-4.42-3.09 0-4.9 2.32-4.9 4.72 0 .94.36 1.94.81 2.49.07.08.08.16.06.25-.08.34-.27 1.09-.31 1.24-.05.2-.17.24-.38.14-1.4-.65-2.28-2.7-2.28-4.35 0-3.54 2.57-6.79 7.41-6.79 3.89 0 6.91 2.77 6.91 6.47 0 3.86-2.43 6.96-5.81 6.96-1.13 0-2.2-.59-2.57-1.28l-.7 2.6c-.25.97-.93 2.19-1.39 2.93A10 10 0 0 0 12 22c5.52 0 10-4.48 10-10S17.52 2 12 2z"/></svg>
+                </a>
+            </nav>
+        </div>
+    </footer>
+    <div class="sticky-reserve" id="stickyReserve" aria-hidden="true">
+      <a href="#reservar" class="sticky-reserve-btn">Reservar cita →</a>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+</html>
